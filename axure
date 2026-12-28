@@ -1,0 +1,12 @@
+Azure is Microsoft's cloud computing platform. Instead of buying and maintaining your own servers, you rent computing power, storage, databases and other services over the internet and usually pay for what you use.
+
+The core services are:
+
+Virtual Machines provide virtual servers where you can run applications.
+Blob Storage stores files such as images, backups and logs.
+Azure SQL Database is a managed SQL database, and Azure also offers managed MySQL and PostgreSQL.
+Azure Functions runs your code without you managing any servers.
+Microsoft Entra ID and Azure RBAC control who can access what.
+Virtual Network (VNet) gives you a private network for your resources.
+
+For example, a mobile app might run its backend on Virtual Machines, keep user photos in Blob Storage and store account data in Azure SQL Database. If traffic suddenly grows, Virtual Machine Scale Sets can automatically add servers and remove them when it drops.
